@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+}
+
+.container {
+    padding: 20px;
+}
+body {
+    position: relative;
+    background-color: #0e0e0e;
+    color: white;
+}
+body {
+    position: relative;
+    background-color: #0e0e0e;
+    color: white;
+}
+
+/* Capa decorativa con MUCHOS íconos */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    background-image:
+        url("https://cdn-icons-png.flaticon.com/512/841/841364.png"),
+        url("https://cdn-icons-png.flaticon.com/512/841/841364.png"),
+        url("https://cdn-icons-png.flaticon.com/512/841/841364.png"),
+        url("https://cdn-icons-png.flaticon.com/512/841/841364.png"),
+        url("https://cdn-icons-png.flaticon.com/512/841/841364.png"),
+        url("https://cdn-icons-png.flaticon.com/512/841/841364.png"),
+        url("https://cdn-icons-png.flaticon.com/512/841/841364.png"),
+        url("https://cdn-icons-png.flaticon.com/512/841/841364.png"),
+        url("https://cdn-icons-png.flaticon.com/512/841/841364.png"),
+        url("https://cdn-icons-png.flaticon.com/512/841/841364.png"),
+        url("https://cdn-icons-png.flaticon.com/512/841/841364.png"),
+        url("https://cdn-icons-png.flaticon.com/512/841/841364.png");
+
+    background-size:
+        60px,
+        90px,
+        70px,
+        110px,
+        80px,
+        100px,
+        65px,
+        95px,
+        75px,
+        120px,
+        85px,
+        105px;
+
+    background-position:
+        5% 10%,
+        20% 30%,
+        35% 15%,
+        50% 40%,
+        65% 20%,
+        80% 35%,
+        10% 65%,
+        30% 80%,
+        55% 70%,
+        75% 85%,
+        90% 60%,
+        45% 90%;
+
+    background-repeat: no-repeat;
+
+    opacity: 0.12;        /* MUCHOS, PERO SUAVES */
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Fuente global */
+body {
+    font-family: 'Poppins', sans-serif;
+}

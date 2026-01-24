@@ -1,0 +1,23 @@
+.button {
+    padding: 15px;              /* ← tu variable solicitada */
+    background-color: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 1000;
+    display: inline-block;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.button:hover {
+    background-color: #11176b;
+    transform: scale(1.05);
+}
+
+/* 📱 Responsive */
+@media (max-width: 300px) {
+    .button {
+        width: 900%;
+        text-align: center;
+    }
+}

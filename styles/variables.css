@@ -1,0 +1,69 @@
+
+:root {
+    --primary-color: #14191d;
+    --secondary-color: #424242;
+    --text-color: #ffffff;
+}
+.gustos-container {
+    display: flex;
+    gap: 20px;              /* Espacio entre los cuadros */
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.gusto-card {
+    width: 300px;            /* Cada cuadro del mismo tamaño */
+    text-align: center;
+    background-color: #000000;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    padding: 15px;
+    transition: transform 0.2s ease;
+}
+
+.gusto-card:hover {
+    transform: scale(1.03);
+}
+
+.gusto-card img {
+    width: 65%;
+    height: 100;      /* MISMO ALTO PARA TODAS */
+    object-fit: cover;  /* NO SE DEFORMAN */
+    border-radius: 8px;
+}
+
+
+.gusto-card p {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #333333;
+}
+
+/* Responsive: apila los cuadros en móvil */
+@media (max-width: 650px) {
+    .gustos-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .gusto-card {
+        width: 90%; /* Ocupa casi todo el ancho en móvil */
+    }
+}
+
+/* Título MIS GUSTOS */
+.center-box h2 {
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* Títulos de tarjetas */
+.gusto-card h2 {
+    font-weight: 600;
+}
+
+/* Texto de las tarjetas */
+.gusto-card p {
+    font-weight: 300;
+    line-height: 1.6;
+}
