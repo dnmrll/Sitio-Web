@@ -118,3 +118,32 @@
         height: auto;
     }
 }
+/* Esto une las dos partes del header y hace que bajen juntas */
+.header-kinal-main {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Evita que los cuadros se salgan a los lados (error del cuadro salido) */
+.container-kinal {
+    width: 90%;
+    max-width: 1400px; /* Para que llene la pantalla en PC */
+    margin: 0 auto;
+    overflow: hidden; /* Corta cualquier cosa que intente salirse */
+    box-sizing: border-box;
+}
+
+/* Tarjetas más anchas para que no se vea "pequeño" */
+.kinal-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 30px;
+    flex: 1; /* Se estiran para llenar el espacio */
+    min-width: 320px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    color: #333;
+}

@@ -2,7 +2,6 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Biografía</title>
     <link rel="stylesheet" href="components/common/Button/Button.css">
     <link rel="stylesheet" href="styles/variables.css">
@@ -13,21 +12,56 @@
 
     <header class="header">
         <nav>
-            <a href="index.html" class="button">Inicio</a>
-            <a href="kinal.html" class="button">Fundación Kinal</a>
+            <a href="index.html" class = "button">Inicio</a>
+            <a href="kinal.html" class = "button">Fundación Kinal</a>
+            
         </nav>
+        
     </header>
+    <main class="container" style="margin-top: 40px;">
+        
+        <div class="bio-card">
+            <div class="bio-header">
+                <img src="https://st4.depositphotos.com/4296351/26551/v/950/depositphotos_265513870-stock-illustration-yellow-chicken-cartoon-illustration-cartoon.jpg" alt="Mi Foto" class="profile-pic">
+                <div>
+                    <h1 style="font-size: 40px; margin: 0;">Hugo Daniel Muralles Rivera</h1>
+                    <p style="font-size: 20px; color: #58a6ff;">Estudiante de Informática en Fundación Kinal</p>
+                    <p>Tengo 17 años y me apasiona la tecnología y la música.</p>
+                </div>
+            </div>
+        </div>
 
-    <main class="container">
-        <p></p>
-    </main>
+        <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+            
+            <div class="bio-card" style="flex: 1; min-width: 300px;">
+                <h2 style="color: #f1b900;">🎓 Formación Académica</h2>
+                <ul style="line-height: 2; font-size: 18px;">
+                    <li><strong>Primaria:</strong> Escuela Tecun Uman</li>
+                    <li><strong>Básicos:</strong> Colegio Torricelli</li>
+                    <li><strong>Diversificado:</strong> Fundación Kinal</li>
+                </ul>
+            </div>
 
-    <div class="center-box">
-        <h2>Sobre mi</h2>
-        <p>
+            <div class="bio-card" style="flex: 1; min-width: 300px;">
+                <h2 style="color: #58a6ff;">⚡ Habilidades Técnicas</h2>
+                <ul style="line-height: 2; font-size: 18px;">
+                    <li>Interpretación de Piano</li>
+                    <li>Interpretación de Guitarra</li>
+                    <li>Mantenimiento de Computadoras</li>
+                    <li>Trabajo en Equipo</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="bio-card">
+            <h2 style="color: #881d4a;">🚀 Mis Objetivos</h2>
+            <p style="font-size: 19px; line-height: 1.6;">
+                Mi meta principal es graduarme de Fundación Kinal y seguir una carrera de musica, Me gustaría trabajar en lugares donde pueda socializar, conocer mas gente.
             </p>
-        <img src="img/ejemplo.jpg" alt="Imagen de ejemplo">
-    </div>
+        </div>
+
+    </main>
 
 </body>
 </html>
