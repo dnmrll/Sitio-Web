@@ -6,61 +6,23 @@
 .button {
     min-width: 220px;
     padding: 20px;
-
     background-color: #000000;
     color: #ffffff;
     text-decoration: none;
-
     border-radius: 8px;
     font-weight: 1000;
     text-align: center;
-
     display: inline-block;
     transition: background-color 0.3s ease, transform 0.2s ease;
 }
 
 /* =========================
-   EFECTO HOVER
+   EFECTO HOVER BOTÓN
    ========================= */
 
 .button:hover {
     background-color: #11176b;
     transform: scale(1.05);
-}
-
-/* =========================
-   📱 RESPONSIVE
-   Ajustes para pantallas
-   muy pequeñas
-   ========================= */
-
-@media (max-width: 300px) {
-    .button {
-        width: 900%;
-        text-align: center;
-    }
-}
-
-/* =========================
-   LÍNEA DIVISORIA DEL HEADER
-   Separa el título principal
-   del contenido inferior
-   ========================= */
-
-.header-divider {
-    width: 80%;              /* Ancho de la línea */
-    height: 3px;             /* Grosor de la línea */
-    background-color: rgb(255, 255, 255); /* Color de la línea */
-    border: none;            /* Elimina borde por defecto del <hr> */
-    margin: 20px auto;       /* Espacio arriba/abajo y centrado */
-}
-
-.header-divider2 {
-    width: 80%;              /* Ancho de la línea */
-    height: 3px;             /* Grosor de la línea */
-    background-color: rgb(0, 0, 0); /* Color de la línea */
-    border: none;            /* Elimina borde por defecto del <hr> */
-    margin: 20px auto;       /* Espacio arriba/abajo y centrado */
 }
 
 /* =========================
@@ -70,21 +32,18 @@
 .button-kinal {
     min-width: 100px;
     padding: 20px;
-
     background-color: #000000;
     color: #ffffff;
     text-decoration: none;
-
     border-radius: 8px;
     font-weight: 1000;
     text-align: center;
-
     display: inline-block;
     transition: background-color 0.3s ease, transform 0.2s ease;
 }
 
 /* =========================
-   EFECTO HOVER
+   HOVER BOTÓN KINAL
    ========================= */
 
 .button-kinal:hover {
@@ -99,21 +58,18 @@
 .button-kinal2 {
     min-width: 40px;
     padding: 20px;
-
     background-color: #000000;
     color: #ffffff;
     text-decoration: none;
-
     border-radius: 8px;
     font-weight: 1000;
     text-align: center;
-
     display: inline-block;
     transition: background-color 0.3s ease, transform 0.2s ease;
 }
 
 /* =========================
-   EFECTO HOVER
+   HOVER BOTÓN KINAL 2
    ========================= */
 
 .button-kinal2:hover {
@@ -121,29 +77,35 @@
     transform: scale(1.05);
 }
 
-
 /* =========================
-   📱 RESPONSIVE
-   Ajustes para pantallas
-   muy pequeñas
+   LÍNEAS DIVISORIAS
    ========================= */
 
-@media (max-width: 300px) {
-    .boton {
-        width: 900%;
-        text-align: center;
-    }
+.header-divider {
+    width: 80%;
+    height: 3px;
+    background-color: #ffffff;
+    border: none;
+    margin: 20px auto;
 }
+
+.header-divider2 {
+    width: 80%;
+    height: 3px;
+    background-color: #000000;
+    border: none;
+    margin: 20px auto;
+}
+
 /* =========================
-   CONTENEDOR GENERAL
-   Une el texto "IDIOMA:"
-   con el selector
+   CONTENEDOR IDIOMA
+   Une texto y select
    ========================= */
 
 .select-box {
-    display: flex;           /* Coloca texto y select en línea */
-    align-items: center;     /* Alinea verticalmente */
-    gap: 10px;               /* Espacio entre texto y selector */
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
 
 /* =========================
@@ -151,50 +113,71 @@
    ========================= */
 
 .select-box .label-desc {
-    color: #ffffff;          /* Texto blanco */
+    color: #ffffff;
     font-weight: 700;
     font-size: 14px;
 }
 
 /* =========================
    SELECTOR DE IDIOMA
-   Estilo tipo píldora
    ========================= */
 
 .select-box .select {
-    background-color: #000000;   /* Fondo negro */
-    color: #ffffff;              /* Texto blanco */
-
-    border: 2px solid #ffffff;   /* Contorno blanco */
-    border-radius: 25px;         /* Bordes redondeados */
-
+    background-color: #000000;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 25px;
     padding: 8px 16px;
     font-weight: 700;
-
     cursor: pointer;
-
-    appearance: none;            /* Elimina estilo nativo */
+    appearance: none;
     -webkit-appearance: none;
     -moz-appearance: none;
 }
 
-/* =========================
-   EFECTO AL HACER CLIC
-   ========================= */
-
 .select-box .select:focus {
-    outline: none;               /* Quita borde azul */
+    outline: none;
 }
 
-/* =========================
-   📱 RESPONSIVE
-   Ajuste en pantallas
-   pequeñas
-   ========================= */
+/* =====================================================
+   📱 RESPONSIVE GENERAL
+   Tablets y teléfonos
+   (MISMA IDEA QUE TÚ DISTE)
+   ===================================================== */
 
-@media (max-width: 300px) {
+@media (max-width: 768px) {
+
+    /* =========================
+       CONTENEDORES DE BOTONES
+       Se apilan en columna
+       ========================= */
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    /* =========================
+       BOTONES
+       Se adaptan al ancho
+       ========================= */
+
+    .button,
+    .button-kinal,
+    .button-kinal2 {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* =========================
+       SELECTOR DE IDIOMA
+       Pasa a vertical
+       ========================= */
+
     .select-box {
-        flex-direction: column;  /* Pasa a vertical si no hay espacio */
-        align-items: flex-start;
+        flex-direction: column;
+        align-items: center;
     }
 }

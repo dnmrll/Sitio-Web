@@ -1,4 +1,3 @@
-
 /* =========================
    HEADER KINAL
    ========================= */
@@ -8,15 +7,13 @@
     color: white;
     padding: 15px;
     display: flex;
-    align-items: center; /* alinea verticalmente */
-    gap: 20px;   
+    align-items: center;
+    gap: 20px;
     position: sticky;
     top: 0;
     background-color: #000000;
     z-index: 1000;
 }
-
-
 
 /* =========================
    NAVEGACIÓN
@@ -32,14 +29,10 @@
     margin-right: 15px;
 }
 
-/* =========================
-   ESPACIO ENTRE BOTONES Y EL ULTIMO
-   (sin mover el primero)
-   ========================= */
-
 .header-kinal a + a {
     margin-left: 3px;
 }
+
 .header-kinal nav a:last-child {
     margin-right: -20px;
 }
@@ -53,15 +46,13 @@
     color: white;
     padding: 15px;
     display: flex;
-    align-items: center; /* alinea verticalmente */
-    gap: 20px;   
+    align-items: center;
+    gap: 20px;
     position: sticky;
     top: 0;
     background-color: #000000;
     z-index: 1000;
 }
-
-
 
 /* =========================
    NAVEGACIÓN
@@ -77,47 +68,42 @@
     margin-right: 15px;
 }
 
-/* =========================
-   ESPACIO ENTRE BOTONES Y EL ULTIMO
-   (sin mover el primero)
-   ========================= */
-
 .header-kinal2 a + a {
     margin-left: 2px;
 }
+
 .header-kinal2 nav a:first-child {
     margin-left: -36px;
 }
+
 .header-kinal nav a:last-child {
     margin-right: 20px;
 }
 
 /* =========================
-   HEADER
+   HEADER GENERAL
    ========================= */
 
 .header {
     background-color: var(--primary-color);
     color: white;
     padding: 15px;
-    
 }
 
-/* Título principal */
+/* =========================
+   TÍTULOS
+   ========================= */
+
 .header h1 {
     font-size: 50px;
     font-weight: 800;
     color: #ffffff;
     letter-spacing: 1.5px;
-
     margin: 0;
     padding-bottom: 10px;
-
     text-transform: uppercase;
 }
-/* =========================
-   TÍTULO "INICIO"
-   ========================= */
+
 .header h1.Inicio {
     font-size: 35px;
     font-weight: 800;
@@ -128,9 +114,8 @@
     text-transform: uppercase;
 }
 
-
 /* =========================
-   NAVEGACIÓN
+   NAVEGACIÓN HEADER
    ========================= */
 
 .header nav {
@@ -142,11 +127,6 @@
     text-decoration: none;
     margin-right: 15px;
 }
-
-/* =========================
-   ESPACIO ENTRE BOTONES
-   (sin mover el primero)
-   ========================= */
 
 .header a + a {
     margin-left: 20px;
@@ -160,16 +140,14 @@
     max-width: 1300px;
     margin: 100px auto;
     padding: 40px;
-
     background-color: #2d2d2d;
     border-radius: 15px;
     box-shadow: 0 10px 75px #000000;
-
     text-align: center;
 }
 
 /* =========================
-   TEXTO
+   TEXTO E IMÁGENES
    ========================= */
 
 .center-box h2 {
@@ -182,10 +160,6 @@
     color: #ffffff;
 }
 
-/* =========================
-   IMÁGENES
-   ========================= */
-
 .center-box img {
     max-width: 100%;
     height: auto;
@@ -193,11 +167,50 @@
     border-radius: 8px;
 }
 
-/* =========================
+/* =====================================================
    📱 RESPONSIVE
-   ========================= */
+   SOLO SE AGREGA ESTA PARTE
+   ===================================================== */
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
+
+    /* Headers en columna */
+    .header-kinal,
+    .header-kinal2 {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        text-align: center;
+    }
+
+    /* Navegación en columna */
+    .header-kinal nav,
+    .header-kinal2 nav,
+    .header nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        margin-top: 10px;
+    }
+
+    /* Quitar márgenes horizontales */
+    .header-kinal nav a,
+    .header-kinal2 nav a,
+    .header nav a {
+        margin: 0;
+    }
+
+    /* Títulos más pequeños */
+    .header h1 {
+        font-size: 32px;
+    }
+
+    .header h1.Inicio {
+        font-size: 26px;
+    }
+
+    /* Caja principal */
     .center-box {
         margin: 40px 15px;
         padding: 20px;
