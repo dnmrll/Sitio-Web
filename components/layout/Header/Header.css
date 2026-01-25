@@ -1,5 +1,5 @@
 /* =========================
-   HEADER KINAL
+   HEADER KINAL 
    ========================= */
 
 .header-kinal {
@@ -7,11 +7,11 @@
     color: white;
     padding: 15px;
     display: flex;
-    flex-wrap: wrap; /* Añadido para flexibilidad */
+    flex-wrap: wrap; 
     align-items: center;
     gap: 20px;
-    position: sticky;
-    top: 0;
+    /* position: sticky eliminado */
+    /* top: 0 eliminado */
     background-color: #000000;
     z-index: 1000;
 }
@@ -47,11 +47,11 @@
     color: white;
     padding: 15px;
     display: flex;
-    flex-wrap: wrap; /* Añadido para flexibilidad */
+    flex-wrap: wrap; 
     align-items: center;
     gap: 20px;
-    position: sticky;
-    top: 0;
+    /* position: sticky eliminado */
+    /* top: 0 eliminado */
     background-color: #000000;
     z-index: 1000;
 }
@@ -90,8 +90,8 @@
     background-color: var(--primary-color);
     color: white;
     padding: 15px;
-    display: flex; /* Añadido para consistencia */
-    flex-wrap: wrap; /* Añadido para flexibilidad */
+    display: flex; 
+    flex-wrap: wrap; 
     justify-content: center;
     align-items: center;
 }
@@ -108,7 +108,7 @@
     margin: 0;
     padding-bottom: 10px;
     text-transform: uppercase;
-    width: 100%; /* Asegura que el título ocupe su propia fila si es necesario */
+    width: 100%; 
     text-align: center;
 }
 
@@ -177,12 +177,10 @@
 
 /* =====================================================
    📱 RESPONSIVE
-   SOLO SE AGREGA ESTA PARTE
    ===================================================== */
 
 @media (max-width: 768px) {
 
-    /* Headers en columna */
     .header-kinal,
     .header-kinal2 {
         flex-direction: column;
@@ -191,7 +189,6 @@
         text-align: center;
     }
 
-    /* Navegación en columna */
     .header-kinal nav,
     .header-kinal2 nav,
     .header nav {
@@ -202,11 +199,10 @@
         margin-top: 10px;
     }
 
-    /* Quitar márgenes horizontales y corregir negativos */
     .header-kinal nav a,
     .header-kinal2 nav a,
     .header nav a {
-        margin: 0 !important; /* El !important asegura que se limpien los márgenes negativos previos solo en móvil */
+        margin: 0 !important; 
     }
 
     .header-kinal2 nav a:first-child {
@@ -217,7 +213,6 @@
         margin-right: 0 !important;
     }
 
-    /* Títulos más pequeños */
     .header h1 {
         font-size: 32px;
     }
@@ -226,11 +221,10 @@
         font-size: 26px;
     }
 
-    /* Caja principal */
     .center-box {
         margin: 40px 15px;
         padding: 20px;
-        max-width: 90%; /* Asegura que no se salga de la pantalla */
+        max-width: 90%; 
     }
 }
 

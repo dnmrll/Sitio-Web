@@ -273,3 +273,32 @@ body::after {
             h1 { font-size: 36px !important; }
             .kinal-card-fix { min-width: 100%; }
         }
+        /* Ajustes extra para asegurar que en móvil todo baje */
+        .bio-header {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap; /* Permite que la foto se ponga arriba del texto en móviles */
+            justify-content: center; /* Centra en móvil */
+        }
+
+        .bio-info-text {
+            flex: 1;
+            min-width: 280px; /* Si el espacio es menor a esto, salta de línea */
+            text-align: left;
+        }
+
+        @media (max-width: 600px) {
+            .bio-info-text {
+                text-align: center; /* Centra el texto solo en celulares */
+            }
+            h1 {
+                font-size: 28px !important; /* Texto más pequeño para que no se corte */
+            }
+            .profile-pic {
+                width: 150px;
+                height: 150px;
+            }
+        }
+
+        

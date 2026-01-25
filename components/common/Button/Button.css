@@ -1,50 +1,35 @@
-/* =========================
-   BOTÓN
-   Estilos base del botón
-   ========================= */
-
-.button {
-    min-width: 220px;
+/* =====================================================
+   ESTILOS BASE PARA TODOS LOS BOTONES
+   (Agrupamos lo repetido para limpiar el código)
+   ===================================================== */
+.button, 
+.button-kinal, 
+.button-kinal2 {
     padding: 20px;
     background-color: #000000;
     color: #ffffff;
     text-decoration: none;
     border-radius: 8px;
-    font-weight: 1000;
+    font-weight: 800; /* 1000 a veces no carga en todas las fuentes, 800 es más seguro */
     text-align: center;
     display: inline-block;
     transition: background-color 0.3s ease, transform 0.2s ease;
+    box-sizing: border-box;
 }
 
-/* =========================
-   EFECTO HOVER BOTÓN
-   ========================= */
+/* Diferencias de ancho */
+.button        { min-width: 220px; }
+.button-kinal  { min-width: 100px; }
+.button-kinal2 { min-width: 40px;  }
 
-.button:hover {
+/* =========================
+   EFECTOS HOVER (Diferenciados)
+   ========================= */
+.button:hover,
+.button-kinal2:hover {
     background-color: #11176b;
     transform: scale(1.05);
 }
-
-/* =========================
-   BOTÓN KINAL
-   ========================= */
-
-.button-kinal {
-    min-width: 100px;
-    padding: 20px;
-    background-color: #000000;
-    color: #ffffff;
-    text-decoration: none;
-    border-radius: 8px;
-    font-weight: 1000;
-    text-align: center;
-    display: inline-block;
-    transition: background-color 0.3s ease, transform 0.2s ease;
-}
-
-/* =========================
-   HOVER BOTÓN KINAL
-   ========================= */
 
 .button-kinal:hover {
     background-color: #f1b900;
@@ -52,75 +37,33 @@
 }
 
 /* =========================
-   BOTÓN KINAL 2
-   ========================= */
-
-.button-kinal2 {
-    min-width: 40px;
-    padding: 20px;
-    background-color: #000000;
-    color: #ffffff;
-    text-decoration: none;
-    border-radius: 8px;
-    font-weight: 1000;
-    text-align: center;
-    display: inline-block;
-    transition: background-color 0.3s ease, transform 0.2s ease;
-}
-
-/* =========================
-   HOVER BOTÓN KINAL 2
-   ========================= */
-
-.button-kinal2:hover {
-    background-color: #11176b;
-    transform: scale(1.05);
-}
-
-/* =========================
    LÍNEAS DIVISORIAS
    ========================= */
-
-.header-divider {
-    width: 80%;
-    height: 3px;
-    background-color: #ffffff;
-    border: none;
-    margin: 20px auto;
-}
-
+.header-divider, 
 .header-divider2 {
     width: 80%;
     height: 3px;
-    background-color: #000000;
     border: none;
     margin: 20px auto;
 }
 
-/* =========================
-   CONTENEDOR IDIOMA
-   Une texto y select
-   ========================= */
+.header-divider  { background-color: #ffffff; }
+.header-divider2 { background-color: #000000; }
 
+/* =========================
+   SELECTOR DE IDIOMA
+   ========================= */
 .select-box {
     display: flex;
     align-items: center;
     gap: 10px;
 }
 
-/* =========================
-   TEXTO "IDIOMA:"
-   ========================= */
-
 .select-box .label-desc {
     color: #ffffff;
     font-weight: 700;
     font-size: 14px;
 }
-
-/* =========================
-   SELECTOR DE IDIOMA
-   ========================= */
 
 .select-box .select {
     background-color: #000000;
@@ -131,55 +74,31 @@
     font-weight: 700;
     cursor: pointer;
     appearance: none;
-    -webkit-appearance: none;
-    -moz-appearance: none;
-}
-
-.select-box .select:focus {
-    outline: none;
 }
 
 /* =====================================================
-   📱 RESPONSIVE GENERAL
-   Tablets y teléfonos
-   (MISMA IDEA QUE TÚ DISTE)
+   📱 RESPONSIVE FINAL (Optimizado)
    ===================================================== */
-
 @media (max-width: 768px) {
-
-    /* =========================
-       CONTENEDORES DE BOTONES
-       Se apilan en columna
-       ========================= */
-
     nav {
         display: flex;
         flex-direction: column;
         align-items: center;
-        gap: 15px;
+        gap: 12px;
+        width: 100%;
     }
 
-    /* =========================
-       BOTONES
-       Se adaptan al ancho
-       ========================= */
-
+    /* En móvil, todos los botones se comportan igual */
     .button,
     .button-kinal,
     .button-kinal2 {
-        width: 100%;
-        max-width: 300px;
-        box-sizing: border-box; /* Asegura que el padding no rompa el ancho en móvil */
-        min-width: unset;      /* Quita el mínimo para que no se desborde */
+        width: 90%;       /* Ocupan casi todo el ancho */
+        min-width: unset; /* Eliminamos restricciones de PC */
+        padding: 15px;    /* Un poco menos de relleno para que no sean toscos */
     }
-
-    /* =========================
-       SELECTOR DE IDIOMA
-       Pasa a vertical
-       ========================= */
 
     .select-box {
         flex-direction: column;
-        align-items: center;
+        margin-top: 15px;
     }
 }

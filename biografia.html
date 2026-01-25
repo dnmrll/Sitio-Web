@@ -2,40 +2,109 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Biografía</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Biografía | Hugo Muralles</title>
+    
     <link rel="stylesheet" href="components/common/Button/Button.css">
     <link rel="stylesheet" href="styles/variables.css">
     <link rel="stylesheet" href="styles/globals.css">
     <link rel="stylesheet" href="components/layout/Header/Header.css">
+
+    <style>
+        /* Ajustes específicos para que esta página sea 100% responsiva */
+        
+        /* Contenedor principal */
+        .container {
+            width: 95%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* La tarjeta de perfil se adapta */
+        .bio-header {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap; /* Permite que la foto se ponga arriba en móviles */
+            justify-content: center;
+        }
+
+        .bio-info-text {
+            flex: 1;
+            min-width: 280px; /* Si el espacio es menor, salta de línea */
+        }
+
+        /* Imagen de perfil responsiva */
+        .profile-pic {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid #11176b;
+            object-fit: cover;
+        }
+
+        /* Media Queries para pantallas pequeñas (Celulares) */
+        @media (max-width: 600px) {
+            .bio-info-text {
+                text-align: center;
+            }
+
+            .bio-info-text h1 {
+                font-size: 28px !important; /* Título más pequeño en móvil */
+            }
+
+            .bio-info-text p {
+                font-size: 16px !important;
+            }
+
+            .profile-pic {
+                width: 140px;
+                height: 140px;
+            }
+
+            .header nav {
+                display: flex;
+                flex-direction: column; /* Botones uno arriba del otro */
+                gap: 10px;
+                align-items: center;
+            }
+            
+            .button {
+                width: 100%; /* Botones a lo ancho en móvil */
+                max-width: 300px;
+            }
+        }
+    </style>
 </head>
-<body>
+<body style="background-color: #424242; margin: 0; padding: 0;"> 
 
     <header class="header">
         <nav>
-            <a href="index.html" class = "button">Inicio</a>
-            <a href="kinal.html" class = "button">Fundación Kinal</a>
-            
+            <a href="index.html" class="button">Inicio</a>
+            <a href="kinal.html" class="button">Fundación Kinal</a>
         </nav>
-        
     </header>
-    <main class="container" style="margin-top: 40px;">
+
+    <main class="container" style="margin-top: 20px;">
         
         <div class="bio-card">
             <div class="bio-header">
                 <img src="https://st4.depositphotos.com/4296351/26551/v/950/depositphotos_265513870-stock-illustration-yellow-chicken-cartoon-illustration-cartoon.jpg" alt="Mi Foto" class="profile-pic">
-                <div>
-                    <h1 style="font-size: 40px; margin: 0;">Hugo Daniel Muralles Rivera</h1>
-                    <p style="font-size: 20px; color: #58a6ff;">Estudiante de Informática en Fundación Kinal</p>
-                    <p>Tengo 17 años y me apasiona la tecnología y la música.</p>
+                <div class="bio-info-text">
+                    <h1 style="font-size: 40px; margin: 0; color: #ffffff;">Hugo Daniel Muralles Rivera</h1>
+                    <p style="font-size: 20px; color: #58a6ff; margin: 10px 0;">Estudiante de Informática en Fundación Kinal</p>
+                    <p style="font-size: 18px; opacity: 0.9;">Tengo 17 años y me apasiona la tecnología y la música.</p>
                 </div>
             </div>
         </div>
 
-        <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+        <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-top: 20px;">
             
             <div class="bio-card" style="flex: 1; min-width: 300px;">
                 <h2 style="color: #f1b900;">🎓 Formación Académica</h2>
-                <ul style="line-height: 2; font-size: 18px;">
+                <ul style="line-height: 1.8; font-size: 17px; padding-left: 20px;">
                     <li><strong>Primaria:</strong> Escuela Tecun Uman</li>
                     <li><strong>Básicos:</strong> Colegio Torricelli</li>
                     <li><strong>Diversificado:</strong> Fundación Kinal</li>
@@ -44,7 +113,7 @@
 
             <div class="bio-card" style="flex: 1; min-width: 300px;">
                 <h2 style="color: #58a6ff;">⚡ Habilidades Técnicas</h2>
-                <ul style="line-height: 2; font-size: 18px;">
+                <ul style="line-height: 1.8; font-size: 17px; padding-left: 20px;">
                     <li>Interpretación de Piano</li>
                     <li>Interpretación de Guitarra</li>
                     <li>Mantenimiento de Computadoras</li>
@@ -54,10 +123,10 @@
 
         </div>
 
-        <div class="bio-card">
+        <div class="bio-card" style="margin-top: 20px;">
             <h2 style="color: #881d4a;">🚀 Mis Objetivos</h2>
-            <p style="font-size: 19px; line-height: 1.6;">
-                Mi meta principal es graduarme de Fundación Kinal y seguir una carrera de musica, Me gustaría trabajar en lugares donde pueda socializar, conocer mas gente.
+            <p style="font-size: 18px; line-height: 1.6;">
+                Mi meta principal es graduarme de Fundación Kinal y seguir una carrera de música. Me gustaría trabajar en lugares donde pueda socializar y conocer más gente.
             </p>
         </div>
 
