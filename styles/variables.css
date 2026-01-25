@@ -14,6 +14,7 @@
 
 .gustos-container {
     display: flex;                /* Tarjetas en fila */
+    flex-wrap: wrap;              /* Permite que bajen si el espacio es poco */
     gap: 20px;                    /* Espacio entre tarjetas */
     justify-content: center;
     margin-top: 30px;
@@ -97,124 +98,7 @@
 
     .gusto-card {
         width: 90%;               /* Se adapta al ancho del móvil */
-    }
-
-    /* =========================
-       TEXTO
-       ========================= */
-
-    .gusto-card p {
-        font-size: 15px;          /* Texto más cómodo en móvil */
-    }
-
-    /* =========================
-       IMÁGENES
-       ========================= */
-
-    .gusto-card img {
-        width: 70%;
-        height: auto;
-    }
-}
-/* =========================
-   VARIABLES GLOBALES
-   ========================= */
-
-:root {
-    --primary-color: #14191d;
-    --secondary-color: #424242;
-    --text-color: #ffffff;
-}
-
-/* =========================
-   CONTENEDOR DE GUSTOS
-   ========================= */
-
-.gustos-container {
-    display: flex;                /* Tarjetas en fila */
-    gap: 20px;                    /* Espacio entre tarjetas */
-    justify-content: center;
-    margin-top: 30px;
-}
-
-/* =========================
-   TARJETA INDIVIDUAL
-   ========================= */
-
-.gusto-card {
-    width: 300px;                 /* Tamaño fijo en desktop */
-    text-align: center;
-    background-color: #000000;
-    border-radius: 10px;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
-    padding: 15px;
-    transition: transform 0.2s ease;
-}
-
-/* Efecto hover */
-.gusto-card:hover {
-    transform: scale(1.03);
-}
-
-/* =========================
-   IMÁGENES DE TARJETA
-   ========================= */
-
-.gusto-card img {
-    width: 65%;
-    height: 100px;               /* Altura uniforme */
-    object-fit: cover;           /* No se deforman */
-    border-radius: 8px;
-}
-
-/* =========================
-   TEXTO DE TARJETA
-   ========================= */
-
-.gusto-card p {
-    margin-top: 10px;
-    font-size: 16px;
-    color: #333333;
-    font-weight: 300;
-    line-height: 1.6;
-}
-
-/* =========================
-   TÍTULOS
-   ========================= */
-
-/* Título principal "MIS GUSTOS" */
-.center-box h2 {
-    font-weight: 700;
-    letter-spacing: 2px;
-}
-
-/* Títulos dentro de cada tarjeta */
-.gusto-card h2 {
-    font-weight: 600;
-}
-
-/* =====================================================
-   📱 RESPONSIVE (MISMO CRITERIO QUE TODO TU PROYECTO)
-   ===================================================== */
-
-@media (max-width: 768px) {
-
-    /* =========================
-       CONTENEDOR
-       ========================= */
-
-    .gustos-container {
-        flex-direction: column;   /* Apila tarjetas */
-        align-items: center;
-    }
-
-    /* =========================
-       TARJETAS
-       ========================= */
-
-    .gusto-card {
-        width: 90%;               /* Se adapta al ancho del móvil */
+        max-width: 350px;         /* Evita que se estiren demasiado en tablets */
     }
 
     /* =========================

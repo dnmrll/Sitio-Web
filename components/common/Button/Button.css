@@ -169,6 +169,8 @@
     .button-kinal2 {
         width: 100%;
         max-width: 300px;
+        box-sizing: border-box; /* Asegura que el padding no rompa el ancho en móvil */
+        min-width: unset;      /* Quita el mínimo para que no se desborde */
     }
 
     /* =========================

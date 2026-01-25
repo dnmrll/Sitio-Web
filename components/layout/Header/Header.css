@@ -7,6 +7,7 @@
     color: white;
     padding: 15px;
     display: flex;
+    flex-wrap: wrap; /* Añadido para flexibilidad */
     align-items: center;
     gap: 20px;
     position: sticky;
@@ -46,6 +47,7 @@
     color: white;
     padding: 15px;
     display: flex;
+    flex-wrap: wrap; /* Añadido para flexibilidad */
     align-items: center;
     gap: 20px;
     position: sticky;
@@ -88,6 +90,10 @@
     background-color: var(--primary-color);
     color: white;
     padding: 15px;
+    display: flex; /* Añadido para consistencia */
+    flex-wrap: wrap; /* Añadido para flexibilidad */
+    justify-content: center;
+    align-items: center;
 }
 
 /* =========================
@@ -102,6 +108,8 @@
     margin: 0;
     padding-bottom: 10px;
     text-transform: uppercase;
+    width: 100%; /* Asegura que el título ocupe su propia fila si es necesario */
+    text-align: center;
 }
 
 .header h1.Inicio {
@@ -194,11 +202,19 @@
         margin-top: 10px;
     }
 
-    /* Quitar márgenes horizontales */
+    /* Quitar márgenes horizontales y corregir negativos */
     .header-kinal nav a,
     .header-kinal2 nav a,
     .header nav a {
-        margin: 0;
+        margin: 0 !important; /* El !important asegura que se limpien los márgenes negativos previos solo en móvil */
+    }
+
+    .header-kinal2 nav a:first-child {
+        margin-left: 0 !important;
+    }
+
+    .header-kinal nav a:last-child {
+        margin-right: 0 !important;
     }
 
     /* Títulos más pequeños */
@@ -214,6 +230,7 @@
     .center-box {
         margin: 40px 15px;
         padding: 20px;
+        max-width: 90%; /* Asegura que no se salga de la pantalla */
     }
 }
 
